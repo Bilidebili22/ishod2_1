@@ -50,6 +50,28 @@ John Halo
 
 takodjer u terminalu - John Halo
 
+
+rezultat push 
+url http://localhost:3000/korisnik
+poslao api
+ime John
+prezime Halo 
+id 5
+
+200 ok 
+
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: text/html; charset=utf-8
+Content-Length: 12
+ETag: W/"c-wSXlhv5e4DZYABvy99afljMU5Cw"
+Date: Mon, 07 Dec 2026 09:13:29 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+rez 
+5 John  Halo
+
 Zadatak 9. 
 prebacivanje na udaljeni repozitorij: 
 git add . 

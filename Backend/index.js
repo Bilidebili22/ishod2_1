@@ -24,7 +24,7 @@ app.put("/korisnik", (req, res) => {
   const k_prezime = req.body.prezime;
   const k_id = req.body.id;
   
-  results = id + " " + k_ime + " " + k_prezime;
+  results = k_id + " " + k_ime + " " + k_prezime;
   console.log("Rezultat: "+results);
   return res.send(results);
 });
